@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <androidx.camera.view.PreviewView android:id="@+id/previewView"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <TextView android:id="@+id/tvQr"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#99000000" android:padding="12dp" android:textColor="#FFFFFF"
+        android:textIsSelectable="true" android:text="Đưa mã QR vào khung hình" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="vertical" android:padding="12dp">
+        <SeekBar android:id="@+id/seekZoom" android:max="100"
+            android:layout_width="match_parent" android:layout_height="48dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center">
+            <Button android:id="@+id/btnSwitch" android:text="Đổi"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btnCapture" android:text="Chụp"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btnTorch" android:text="Đèn"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <Button android:id="@+id/btnSensor" android:text="Sensor"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
